@@ -1,0 +1,312 @@
+/* --- styles.css --- */
+/* This is your new stylesheet for a professional and classy design */
+
+/* 1. DEFINE YOUR COLOR PALETTE & FONTS */
+:root {
+  --primary-color: #005a9c; /* Trustworthy Clinic Blue */
+  --secondary-color: #f8f9fa; /* Clean light gray background */
+  --accent-color: #0096c7; /* A slightly brighter blue for buttons/links */
+  --text-color: #333333; /* Dark gray for soft, readable text */
+  --text-light: #FFFFFF; /* White text for dark backgrounds */
+  
+  --font-heading: 'Montserrat', sans-serif;
+  --font-body: 'Lato', sans-serif;
+  
+  --spacing-small: 8px;
+  --spacing-medium: 16px;
+  --spacing-large: 32px;
+}
+
+/* 2. GLOBAL STYLES (RESET) */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* 3. BODY & TYPOGRAPHY */
+body {
+  font-family: var(--font-body);
+  line-height: 1.6;
+  color: var(--text-color);
+  background-color: #FFFFFF; /* Clean white main background */
+}
+
+h1, h2, h3, h4, h5 {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  margin-bottom: var(--spacing-medium);
+  line-height: 1.2;
+}
+
+h1 { font-size: 2.5rem; }
+h2 { font-size: 2rem; color: var(--primary-color); }
+h3 { font-size: 1.5rem; }
+
+p {
+  margin-bottom: var(--spacing-medium);
+}
+
+a {
+  color: var(--accent-color);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* 4. LAYOUT */
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto; /* Centers the content */
+  padding: var(--spacing-large) 0;
+}
+
+/* 5. COMPONENTS */
+
+/* --- Navigation Bar --- */
+.navbar {
+  background-color: var(--text-light);
+  border-bottom: 1px solid #ddd;
+  padding: var(--spacing-medium) var(--spacing-large);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar .logo {
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--primary-color);
+}
+
+.navbar .nav-links {
+  list-style: none;
+  display: flex;
+}
+
+.navbar .nav-links li {
+  margin-left: var(--spacing-large);
+}
+
+.navbar .nav-links a {
+  font-weight: 700;
+  color: var(--primary-color);
+  padding: var(--spacing-small) var(--spacing-medium);
+  border-radius: 5px;
+}
+
+.navbar .nav-links a:hover {
+  background-color: var(--secondary-color);
+  text-decoration: none;
+}
+
+/* --- Call to Action Button (CTA) --- */
+.btn {
+  display: inline-block;
+  padding: 12px 24px;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.btn-primary {
+  background-color: var(--accent-color);
+  color: var(--text-light);
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: var(--primary-color);
+  transform: translateY(-2px);
+  text-decoration: none;
+}
+
+/* --- Hero Section --- */
+/* --- Hero Section --- */
+.hero {
+  /* This creates the dark overlay AND loads your image */
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('hero-background.jpg');
+  
+  /* This ensures the image fills the space */
+  background-size: cover;
+  background-position: center center;
+  
+  /* We make all text inside white to read against the dark bg */
+  color: var(--text-light); 
+  text-align: center;
+  
+  /* Increased padding for a more dramatic, "classy" look */
+  padding: 100px 0;
+}
+
+.hero h1 {
+  /* This ensures the h1 is also white */
+  color: var(--text-light); 
+  margin-bottom: var(--spacing-medium);
+}
+
+.hero p {
+  /* This ensures the paragraph is also white and sets font size */
+  font-size: 1.2rem;
+  max-width: 600px;
+  margin: 0 auto var(--spacing-large);
+  color: var(--text-light);
+}
+
+
+/* --- Services Section --- */
+.services {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--spacing-large);
+  text-align: center;
+}
+
+.service-card {
+  background-color: var(--secondary-color);
+  padding: var(--spacing-large);
+  border-radius: 8px;
+  flex: 1; /* Each card takes equal space */
+}
+
+.service-card .icon {
+  font-size: 3rem; /* You would use an icon font here */
+  color: var(--primary-color);
+  margin-bottom: var(--spacing-medium);
+}
+
+/* --- Footer --- */
+.footer {
+  background-color: #333;
+  color: var(--text-light);
+  text-align: center;
+  padding: var(--spacing-large);
+  margin-top: var(--spacing-large);
+}
+
+.footer p {
+  margin: 0;
+}
+/* --- Customer Reviews Section --- */
+.reviews-grid {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--spacing-large);
+}
+
+.review-card {
+  background-color: #FFFFFF;
+  border-radius: 8px;
+  padding: var(--spacing-large);
+  flex: 1; /* Each card takes equal space */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+}
+
+.review-card .stars {
+  color: var(--primary-color);
+  font-size: 1.2rem;
+  margin-bottom: var(--spacing-small);
+}
+
+.review-card .review-text {
+  font-style: italic;
+  color: #555;
+  margin-bottom: var(--spacing-medium);
+  flex-grow: 1; /* Ensures cards are same height */
+}
+
+.review-card .reviewer-name {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  color: var(--text-color);
+  margin: 0;
+  text-align: right;
+}
+
+/* --- Mobile Responsiveness for Reviews --- */
+@media (max-width: 768px) {
+  .reviews-grid {
+    flex-direction: column; /* Stack cards on mobile */
+  }
+}
+/* --- Expert Care (Our Services) Section --- */
+.expert-services {
+  background-color: var(--secondary-color);
+  padding: 40px 0;
+}
+
+.section-subtitle {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  color: var(--accent-color);
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: var(--spacing-large);
+}
+
+.expert-services-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* 2-column grid */
+  gap: var(--spacing-medium);
+}
+
+.expert-service-card {
+  background-color: #FFFFFF;
+  border-radius: 8px;
+  padding: var(--spacing-medium);
+  display: flex;
+  align-items: center; /* Vertically centers icon with text */
+  gap: var(--spacing-medium);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.expert-service-card .expert-icon {
+  font-size: 2.5rem;
+  color: var(--primary-color);
+  /* You could add a background/border here */
+  padding: 10px;
+  border-radius: 8px;
+  background-color: var(--secondary-color);
+}
+
+.expert-service-card h3 {
+  margin-bottom: var(--spacing-small);
+}
+
+.expert-service-card p {
+  margin-bottom: 0;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+/* --- Mobile Responsiveness for Grids --- */
+@media (max-width: 768px) {
+  /* This stacks the 3-card layout */
+  .services {
+    flex-direction: column; 
+  }
+  
+  /* This stacks the 2-column service grid */
+  .expert-services-grid {
+    grid-template-columns: 1fr; /* 1 column on mobile */
+  }
+}
